@@ -17,13 +17,15 @@ MS20-VCF clone based on [BartonSynth](https://www.bartonmusicalcircuits.com/synt
 
 Size: 12HP
 
-2 filters in one with a possibility to bridge them and get a band pass filter.
+Two independant filters, with input/output and CV on the cutoff. 
 
-When using the band pass mode, signal IN on filter 1 and OUT on filter 2.
+
+The output of the first filter (top) is normaled to the input of the second one, effectivaly putting both filters in serie. 
+*If you plug a jack into the out of filter 1 (top), you will sever that link. Same if you put a jack in the input of filter 2 (bottom).*
 
 Cutoff + Resonance, with a switch to chose low pass or high pass mode.
 
-CV control on the filter cutoff.
+CV control on the filter cutoff, both CV inputs are normaled to one another, so you can control the cutoff of both filters with  just one CV signal.
 
 Self oscilation if resonance pushed to maximum, can be adjusted with 2 trimmers :
 
@@ -36,9 +38,9 @@ Eurorack standard, 3U 12HP
 
 |   rail   |      Power         |
 |----------|:------------------:|
-|   +12V   |        -mA         |
+|   +12V   |        42mA        |
 |----------|:------------------:|
-|   -12V   |        -mA         |
+|   -12V   |        40mA        |
 |----------|:------------------:|
 |    5V    |         0mA        |
 
@@ -50,9 +52,9 @@ You'll find only the first filter below, the second filter is exactly the same.
 
 ## BoM
 
-[See bom](/assets/bom/MS20-VCF_V1.4--iBoM.html)
+[See bom](/assets/bom/MS20-VCF_V2.0--iBoM.html)
 
-You can donwload the bom in excel format [here](https://github.com/BleepSound/ms20-vcf-double/releases/download/V1.4/MS20-VCF_V1.4--BoM.xlsx).
+You can donwload the bom in excel format [here](https://github.com/BleepSound/ms20-vcf-double/releases/download/V2.0/MS20-VCF_V2.0--BoM.xlsx).
 
 ## Build Informations
 
@@ -82,6 +84,17 @@ Once placed, put the front panel in place, then fasten all components to it. Onc
 ![3D single MS20-VCF(back)](/assets/images/MS20-VCF-3D_bottom.png)
 
 ![3D single MS20-VCF(iso)](/assets/images/MS20-VCF-3D_top30deg.png)
+
+## Version
+
+### V2.0
+ - Add R18 (10k) resistor to CV Inv input
+ - Update BoM with extra details and informations
+
+ ### V2.0
+ - Update front panel and pots positions
+ - Change normalization btw inputs to put both filter in series
+ - CV normalized to one another
 
 ## Download
 
