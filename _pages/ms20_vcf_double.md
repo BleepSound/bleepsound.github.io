@@ -17,15 +17,14 @@ MS20-VCF clone based on [BartonSynth](https://www.bartonmusicalcircuits.com/synt
 
 Size: 12HP
 
-Two independant filters, with input/output and CV on the cutoff. 
-
-
-The output of the first filter (top) is normaled to the input of the second one, effectivaly putting both filters in serie. 
-*If you plug a jack into the out of filter 1 (top), you will sever that link. Same if you put a jack in the input of filter 2 (bottom).*
+Two independant Sallen-key (MS-20 VCF style) filters.
 
 Cutoff + Resonance, with a switch to chose low pass or high pass mode.
 
 CV control on the filter cutoff, both CV inputs are normaled to one another, so you can control the cutoff of both filters with  just one CV signal.
+
+The output of the first filter (top) is normaled to the input of the second one, effectivaly putting both filters in series. 
+*If you plug a jack into the out of filter 1 (top), you will sever that link. Same if you put a jack in the input of filter 2 (bottom).*
 
 Self oscilation if resonance pushed to maximum, can be adjusted with 2 trimmers :
 
@@ -62,7 +61,7 @@ Uses an SMD LM13700 because the DIP ones are not produced anymore, hence more ex
 
 Regular build, I use ceramic capacitors but you can use film/polyester.
 
-:warning: When building modules, always do it in this order (from smallest component to highest):
+:warning: When building modules, work your way up from small to big (any SMD stuff first, then through hole stuff following that list):
 - diodes
 - resistors
 - DIP chips
@@ -75,7 +74,10 @@ To solder the headers, place them and place both PCBs in their final position be
 For the next parts, always place them without soldering them on: 
 - jacks, pots and switches that go throught the front panel
 
-Once placed, put the front panel in place, then fasten all components to it. Once this is done, you can solder all the remaining components.
+**For SynthShed kits:**
+*Use the spline shaft pots as the cutoff pot (central one), and use the round shaft pots for res and CV attenuation*
+
+Once placed, put the front panel in place, then fasten all components to it. Once this is done, you can solder everything.
 
 ## Images
 
@@ -87,11 +89,11 @@ Once placed, put the front panel in place, then fasten all components to it. Onc
 
 ## Version
 
-### V2.0
- - Add R18 (10k) resistor to CV Inv input
- - Update BoM with extra details and informations
+### V1.4
+ - Functionnal, will work as is
+ - previous layout which I think wasn't the best
 
- ### V2.0
+### V2.0
  - Update front panel and pots positions
  - Change normalization btw inputs to put both filter in series
  - CV normalized to one another
